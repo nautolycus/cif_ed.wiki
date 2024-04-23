@@ -1,0 +1,12 @@
+Welcome to the cif_ed wiki!
+
+This wiki will track progress in the NanED project to standardise electron diffraction reporting in journals and databases, with enhancements to CIF dictionaries and checkCIF routines as required.
+
+The GitHub project contains:
+
+* cif_ed.dic : a draft electron diffraction dictionary. This is currently set up as a new extension dictionary, but if in the end only few new data names are needed, it may be incorporated into the core (and possibly imgCIF) dictionaries.
+* docs : a folder containing supporting documentation.
+  * docs/ed.pdf : a PDF typeset representation of the draft dictionary to facilitate review by people unfamiliar with DDL formalism.
+  * docs/proposal.md : the initial proposals of the NanED standardisation committee, with suggested enhancements.
+  * docs/electron_examples.md : a survey of current usage in CIFs reporting 3DED structure determinations.
+  * docs/recommendations.md : draft recommendations to authors to harmonise their use of CIF items.
