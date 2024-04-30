@@ -1,0 +1,20 @@
+This is a page describing our philosophy in presenting the draft electron diffraction density. It will also help us to track issues that arise.
+
+## Philosophical approach
+
+We are currently using this GitHub project to make concrete the proposals for new or revised data items to handle structure determinations by electron diffraction. We are building the new definitions in a fully consistent extension dictionary written in DDLm. This allows us to focus on the specifics of electron diffraction without the distractions of all the other material already in the core dictionary. In the long term, when consensus has been reached omn the contents of this dictionary, the definitions may be transferred into the core dictionary itself, so there may be no need to keep this as a separate dictionary in the future. But in its early draft, it also allows us to write `straw man' definitions that can be directly criticised on grounds of lack of precision or error, without any commitment to maintain these draft ideas. This can be a more useful way of making progres sthat endlessly debating possible alternatives.
+
+## Items needing discussion
+
+### All-underscore aliases
+
+This draft dictionary follows the DDLm canonical naming approache, _i.e._ category name separated from the data item identifier by a full point. Since DDLm allows aliases, I have also supplied an 'all-underscore' equivalent, but current COMCIFS practice discourages this for new data names. Does the NanED group have strong views on this?
+
+### `_refine_diff.potential_*` data names
+
+Lukas has suggested that these are needed since the typical items relating to features in the difference Fourier maps relate specifically to scattering density.
+
+1. The existing core category REFINE_DIFF seems appropriate, but its textual description retains the 'density' specificity: _The CATEGORY of data items which specify the scattering density limits in a difference Fourier map after the structure has been refined. The RMS value is with respect to the arithmetic mean density, and is derived from summations over each grid point in the asymmetric unit of the cell._ The definition has been reworded to include 'electrostatic potential' - is that right, or is 'electronic potential' better? Is the new definition OK, or is it still too specific _i.e._ might there be other quantities represented in a difference Fourier map that this category could also relate to?
+2. The `_refine_diff.potential_*` definitions are modelled very closely on the 'density' ones. Too closely? Should the wordings be modified to a more correct terminology.
+3. Lukas suggests units of 'volt' **or** 'electrons per angstrom' and calls for community discussion. In line with the principle of 'start with a concrete example', I have opted for 'electrons per angstrom'. If either is chosen, the file templ_enum.cif that the core dictionary imports will have to be updated - neither unit is currently allowed within the core dictionary.
+4. We need to provide reasonable enumeration ranges for these quantities (depends on the units chosen, of course). Can Lukas suggest sensible ranges (ideall for both suggested units, so that we can switch to the 'volts'-based definitions if that is the later choice.
