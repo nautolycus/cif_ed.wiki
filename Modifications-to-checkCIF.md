@@ -23,7 +23,9 @@ Affected alerts: **PLAT082, PLAT084, RINTA01**
 
 1. Scan for `_diffrn_radiation_probe` and recognise 'electron' as keyword. PLATON still seems to be using `_diffrn_radiation_type` as diagnostic. It should fall back to this if `_diffrn_radiation_probe` is absent and issue an ALERT if both are present but contradictory. The value of `_diffrn_radiation_probe` must take precedence if present.
 
-2. Ideally scan for `_refine_diffraction_theory   dynamical` to indicate if dynamical refinement carried out. Does PLATON perform internal calculations that can be done differently for dynamical refinement? If so, what changes are needed in check.def to report accordingly? Or is it sufficient for checkCIF to load the relevant check.def file?
+2. A corollary of `_diffrn_radiation_probe   electron` is that the units must be modified (electrons per angstrom instead of electrons per angstrom cubed). Similarly for 'neutron'. For electron diffraction at least, Lukas is happy with the enumeration limits in the CIF dictionary.
+
+3. Ideally scan for `_refine_diffraction_theory   dynamical` to indicate if dynamical refinement carried out. Does PLATON perform internal calculations that can be done differently for dynamical refinement? If so, what changes are needed in check.def to report accordingly? Or is it sufficient for checkCIF to load the relevant check.def file?
 
 ### Changes in check.def_ed_kin
 
