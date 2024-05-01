@@ -29,5 +29,32 @@ Affected alerts: **PLAT082, PLAT084, RINTA01**
 
 ### Changes in check.def_ed_kin
 
+Test changes by mh 2024-04-29:
+```
+So far the only changes that I have made are the following:
+
+Test _082:
+Limits: 0.10 0.15 0.20 to 0.10 0.18 0.25
+
+Test _340:
+Limits: .004 0.01 0.05 to .008 0.02 0.10
+
+Test _341:
+Limits: .006 .015 .075 to .012 .030 .150
+
+Test _342:
+Limits: .008 .020 .100 to .016 .040 .200
+
+Test _355:
+_355 0.18 0.25  0.3 3 A   0 0 1 0    
+Long   O-H (X0.82,N0.98A) $A -$B . $F Ang.
+
+to
+
+_355 0.27 0.37  0.5 3 A   0 0 1 0    
+Long   O-H (X0.82,N0.98A) $A -$B . $F Ang. (electron)
+
+I will need to do some extra coding for the 881 test and 084.
+```
 
 ### Changes in check.def_ed_dyn
