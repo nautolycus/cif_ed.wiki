@@ -1,16 +1,14 @@
 ## NanED proposal
 
-* Recognize kinematical and dynamical refinement
-* For kinematical refinement, relax limits for Alerts A/B for some quantities. The proposed quantities are:
-    * Rint – alert A above 25%, alert B above 15%
-    * Robs – Alert A above 25%, alert B above 18%
-    * wRall2 – what would be suitable limits?
+> * Recognize kinematical and dynamical refinement
+> * For kinematical refinement, relax limits for Alerts A/B for some quantities. The proposed quantities are:
+>    * Rint – alert A above 25%, alert B above 15%
+>    * Robs – Alert A above 25%, alert B above 18%
+>    * wRall2 – what would be suitable limits?
 Affected alerts: **PLAT082, PLAT084, RINTA01**
-*	Relax the limit for the alert on Low Bond Precision on C-C Bonds. What would be a suitable value ? Affected alert: **PLAT340**
-
-*	For dynamical refinement remove alerts A and B for missing Rint. Affected alert: **PLAT881**
-
-*	Adjust the limits for the alert on too long Long O-H bond, because in electron diffraction it is normal to obtain longer bonds than the neutron values. Affected alert : **PLAT355**
+> *	Relax the limit for the alert on Low Bond Precision on C-C Bonds. What would be a suitable value ? Affected alert: **PLAT340**
+> *	For dynamical refinement remove alerts A and B for missing Rint. Affected alert: **PLAT881**
+> *	Adjust the limits for the alert on too long Long O-H bond, because in electron diffraction it is normal to obtain longer bonds than the neutron values. Affected alert : **PLAT355**
 
 ## checkCIF procedural changes
 
