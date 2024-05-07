@@ -22,5 +22,6 @@ This is a brief indication od possible stakeholders in the NanED/IUCr electron d
 | Other software | Meet ED requirements | Implement new CIF data definitions | | COMCIFS to post details of new definitions to cif-developers list once the dictionary extensions are approved | |
 | **Databases** ||||||
 | CCDC | Curate ED structures | Be aware of new definitions | _2 May 2024_ (meeting with IUCr): expressed interest; already identify ED structures; will share CIFs with IUCr to survey current usage of core definitions | | P |
+| COD | Curate ED structures | Be aware of new definitions | _7 May 2024_ (email to bm): wanted to know 'IUCr-approved' checkCIF parameters for ED structures | bm to direct Antanas Vaitkus to docs when pushd to COMCIFS cif_ed project | P | 
 | **Equipment vendors** ||||||
 | Vendors | Compliance with standards | Provide all information needed for data integration to meet requirements identified by this project | | |
