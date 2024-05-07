@@ -1,6 +1,6 @@
 This is a brief indication od possible stakeholders in the NanED/IUCr electron diffraction standardisation project, with indications of progress in meeting their requirements.
 
-| Actor | Interest | Goal | Activities | Remaining actions | Target met? |
+| Actor | Interest | Goal | Activities | Remaining actions | Target met? (P = 'Partially') |
 | ----- | -------- | ---- | ---------- | ----------------- | ----------- |
 | **NanED secondment**   ||||||
 | IUCr  | Meeting contract requirements, achieving standardisation, training students  | Hosting Marco | Meetings, presentations, dictionary drafting | Final wrap-up | Y |
@@ -12,3 +12,15 @@ This is a brief indication od possible stakeholders in the NanED/IUCr electron d
 |                                        |                           | Supply definitions for _Online Dictionary of Crystallography_ | NanED students and project members can supply initial suggestions | | |
 | COMCIFS | Extend CIF dictionary(ies) | Review/approve community proposals | Provide GitHub project for work in progress | _Will provide initial technical review at close of Marco's secondment_ | |
 | Commission on Nomenclature | Standardisation of terminology | Respond to community concerns | _April 2024: Carol Brock (Chair) expressed interest in possible activity_ | Marco has raised need for converging on agreed terminology; can be met in part by use of 'preferred' terms in cif_ed.dic and by new definitions in _Online Dictionary_. Community to consider if a nomenclature report to be submitted to the Commission would be useful/appropriate. | |
+| **IUCr Journals** ||||||
+| Commission on Journals | Attracting high-quality papers | Guide authors through _Notes for Authors_ and best-pratice recommendations | Draft recommendations posted on GitHub project | Approve updated _Notes for Authors_, experimental table guidance, model CIFs | |
+| Chester editorial staff | Facilitate good-quality submissions | Provide updated _Notes for Authors_, experimental table guidance, model CIFs | Develop recommendations as posted on this site | identify or help (NanED?) authors to provide a model CIF | P |
+|      | Improve validation | Modify checkCIF to reduce unnecessary alerts for ED structures | Implemented mods to _PLATON_ limits in check.def if ED structures detected | Modify other checkCIF tests | P |
+| **Software authors** ||||||
+| _PLATON_ (Ton Spek) | Improving checkCIF | Optimise _PLATON_ calculations and reports for ED | | Liaise with Mike Hoyland | |
+| _JANA_ (Lukas) | Provide necessary CIF information for ED structures | Implement definitions drafted in cif_ed.dic and recommendations from this project |  | ? Liaise with Mike Hoyland to provide checkCIF test runs |  |
+| Other software | Meet ED requirements | Implement new CIF data definitions | | COMCIFS to post details of new definitions to cif-developers list once the dictionary extensions are approved | |
+| **Databases** ||||||
+| CCDC | Curate ED structures | Be aware of new definitions | _2 May 2024_ (meeting with IUCr): expressed interest; already identify ED structures; will share CIFs with IUCr to survey current usage of core definitions | | P |
+| **Equipment vendors** ||||||
+| Vendors | Compliance with standards | Provide all information needed for data integration to meet requirements identified by this project | | |
