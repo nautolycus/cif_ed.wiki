@@ -3,7 +3,7 @@ Here is a suggested timetable for moving ahead with the NanED/IUCr electron diff
 | Date | Description |
 | ---- | ----------- |
 | **Phase 1** | |
-| 2024 April 26 - 2024 May 9 | Marco's secondment in Chester |
+| 2024 April 15 - 2024 May 9 | Marco's secondment in Chester |
 | 2024 May 8 | Status/wrap-up meeting with Marco |
 | 2024 May 8/9 | nautolycus GitHub project contents pushed to COMCIFS GitHub for public review |
 | **Phase 2** | |
