@@ -14,7 +14,7 @@ This is a brief indication od possible stakeholders in the NanED/IUCr electron d
 | Commission on Nomenclature | Standardisation of terminology | Respond to community concerns | _April 2024: Carol Brock (Chair) expressed interest in possible activity_ | Marco has raised need for converging on agreed terminology; can be met in part by use of 'preferred' terms in cif_ed.dic and by new definitions in _Online Dictionary_. Community to consider if a nomenclature report to be submitted to the Commission would be useful/appropriate. | |
 | **IUCr Journals** ||||||
 | Commission on Journals | Attracting high-quality papers | Guide authors through _Notes for Authors_ and best-pratice recommendations | Draft recommendations posted on GitHub project | Approve updated _Notes for Authors_, experimental table guidance, model CIFs | |
-| Chester editorial staff | Facilitate good-quality submissions | Provide updated _Notes for Authors_, experimental table guidance, model CIFs | Develop recommendations as posted on this site | identify or help (NanED?) authors to provide a model CIF | P |
+| Chester editorial staff | Facilitate good-quality submissions | Provide updated _Notes for Authors_, experimental table guidance, model CIFs | Develop recommendations as posted on this site | Identify or help (NanED?) authors to provide a model CIF | P |
 |      | Improve validation | Modify checkCIF to reduce unnecessary alerts for ED structures | Implemented mods to _PLATON_ limits in check.def if ED structures detected | Modify other checkCIF tests | P |
 | **Software authors** ||||||
 | _PLATON_ (Ton Spek) | Improving checkCIF | Optimise _PLATON_ calculations and reports for ED | | Liaise with Mike Hoyland | |
@@ -24,4 +24,5 @@ This is a brief indication od possible stakeholders in the NanED/IUCr electron d
 | CCDC | Curate ED structures | Be aware of new definitions | _2 May 2024 (meeting with IUCr)_: expressed interest; already identify ED structures; will share CIFs with IUCr to survey current usage of core definitions | | P |
 | COD | Curate ED structures | Be aware of new definitions | _7 May 2024 (email to bm)_: wanted to know 'IUCr-approved' checkCIF parameters for ED structures | bm to direct Antanas Vaitkus to docs when pushed to COMCIFS cif_ed project | P | 
 | **Equipment vendors** ||||||
-| Vendors | Compliance with standards | Provide all information needed for data integration to meet requirements identified by this project | | |
+| Rigaku | Compliance with standards | Provide all information needed for data integration to meet requirements identified by this project | | |
+| Other vendors | Compliance with standards | Provide all information needed for data integration to meet requirements identified by this project | _8 May 2024: Alex Stanley introduces Marco to Mark Benson_ | |
