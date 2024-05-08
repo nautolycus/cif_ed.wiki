@@ -10,3 +10,4 @@ The GitHub project contains:
   * docs/proposal.md : the initial proposals of the NanED standardisation committee, with suggested enhancements.
   * docs/electron_examples.md : a survey of current usage in CIFs reporting 3DED structure determinations.
   * docs/recommendations.md : draft recommendations to authors to harmonise their use of CIF items.
+  * docs/platon_checks.pdf: summary of all checks currently available to _PLATON_, to allow consideration of others that might need to be altered or suppressed.
