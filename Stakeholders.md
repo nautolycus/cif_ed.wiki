@@ -23,6 +23,8 @@ This is a brief indication od possible stakeholders in the NanED/IUCr electron d
 | **Databases** ||||||
 | CCDC/ICSD | Curate ED structures | Be aware of new definitions | _2 May 2024 (meeting with IUCr)_: expressed interest; already identify ED structures; will share CIFs with IUCr to survey current usage of core definitions | | P |
 | COD | Curate ED structures | Be aware of new definitions | _7 May 2024 (email to bm)_: wanted to know 'IUCr-approved' checkCIF parameters for ED structures | bm to direct Antanas Vaitkus to docs when pushed to COMCIFS cif_ed project | P | 
-| **Equipment vendors** ||||||
+| **Equipment vendors and data collection software authors** ||||||
 | Rigaku | Compliance with standards | Provide all information needed for data integration to meet requirements identified by this project | _8 May 2024: Alex Stanley introduces Marco to Mark Benson_ | |
 | Other vendors | Compliance with standards | Provide all information needed for data integration to meet requirements identified by this project | | |
+| _INSTAMATIC_ (Xiaodong Zou) | Automation of data collection | Provide interoperable data sets | _Encourage to offer imgCIF as a standardised metadata format_ | | |
+| Other NanED members' bespoke software | Automation of data collection | Provide interoperable data sets | _Encourage to offer imgCIF as a standardised metadata format_ | | | 
